@@ -1,11 +1,12 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Inicio from './components/Inicio.vue'
 import Instructivos from './components/Instructivos.vue'
+import PreguntasFrecuentes from './components/PreguntasFrecuentes.vue'
 
 const routes = [
     { path: '/', name: 'inicio', component: Inicio },
     { path: '/instructivos', name: 'instructivos', component: Instructivos },
-    { path: '/preguntas-frecuentes', name: 'preguntas_frecuentes', component: Inicio },
+    { path: '/preguntas-frecuentes', name: 'preguntas_frecuentes', component: PreguntasFrecuentes },
     { path: '/legislacion', name: 'legislacion', component: Inicio },
     { path: '/contacto', name: 'contacto', component: Inicio }
 ]
