@@ -25,9 +25,9 @@
                 </p>
 
                 <!-- Bloque 2: ¿Querés publicar en el BOE? -->
-                <h2 class="bg-[#142c3e] text-[#e9edf1] px-5 py-3.5 text-xl sm:text-[25px] font-bold leading-[1.2] mb-4">
+                <div class="bg-[#142c3e] text-[#e9edf1] px-5 py-3.5 text-xl sm:text-[25px] font-bold leading-[1.2] mb-4">
                     ¿Querés publicar en el BOE?
-                </h2>
+                </div>
                 <p class="text-[#142c3e] text-[15px] sm:text-base leading-[1.6] mb-3">
                     La aplicación de Cidi te permite ingresar a <strong>Gestión BOE</strong> para así poder hacer el envío de las publicaciones o edictos. Tenes que estar registrado como <strong>CIUDADANO DIGITAL</strong> con el <strong>Nivel de seguridad 2 – Verificado.</strong>
                 </p>

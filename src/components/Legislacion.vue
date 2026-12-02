@@ -17,9 +17,9 @@
 
                 <!-- Bloque 1: LEY Nº 10074 -->
                 <div class="mb-4">
-                    <h2 class="bg-[#142c3e] text-[#fafafa] px-5 py-3.5 text-xl sm:text-[26px] font-bold leading-[1.2] mb-4">
+                    <div class="bg-[#142c3e] text-[#fafafa] px-5 py-3.5 text-xl sm:text-[26px] font-bold leading-[1.2] mb-4">
                         LEY Nº 10074
-                    </h2>
+                    </div>
                     <div class="flex flex-col items-end gap-3 text-right">
                         <a
                             href="https://boletinoficial.cba.gov.ar/wp-content/4p96humuzp/2018/07/080812_BOCba.pdf"
@@ -59,9 +59,9 @@
                         v-for="norma in Normativas_Adicionales"
                         :key="norma.titulo"
                     >
-                        <h2 class="bg-[#142c3e] text-[#fafafa] px-5 py-3.5 text-xl sm:text-[26px] font-semibold leading-[1.2] mb-3.5">
-                            {{ norma.titulo }}
-                        </h2>
+                        <div class="bg-[#142c3e] text-[#fafafa] px-5 py-3.5 text-xl sm:text-[26px] font-semibold leading-[1.2] mb-3.5">
+                            {{ norma.titulo }} a
+                        </div>
                         <div class="text-right">
                             <a
                                 :href="norma.url"
