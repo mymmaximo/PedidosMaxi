@@ -18,7 +18,7 @@
                 <!-- Barra Institucional -->
                 <div class="bg-[#142c3e] text-[#e9edf1] px-5 py-3.5 text-xl sm:text-[25px] font-bold leading-[1.2] mb-4">
                     BOLETÍN OFICIAL DE LA PROVINCIA DE CORDOBA
-                </h2>
+                </div>
 
                 <!-- Datos de Contacto -->
                 <div class="flex flex-col items-end text-right text-[#142c3e] gap-4 mb-8">
