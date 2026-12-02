@@ -16,7 +16,7 @@
             <div class="w-full lg:w-[65%] flex flex-col">
 
                 <!-- Barra Institucional -->
-                <h2 class="bg-[#142c3e] text-white px-5 py-3.5 text-lg sm:text-[22px] font-bold leading-[1.2] mb-6 uppercase">
+                <div class="bg-[#142c3e] text-[#e9edf1] px-5 py-3.5 text-xl sm:text-[25px] font-bold leading-[1.2] mb-4">
                     BOLETÍN OFICIAL DE LA PROVINCIA DE CORDOBA
                 </h2>
 
