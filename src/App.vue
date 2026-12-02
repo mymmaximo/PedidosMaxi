@@ -18,28 +18,49 @@
                     />
                 </div>
 
-                <!-- Buscador Optimizado por Google (Derecha) -->
-                <div class="w-full md:w-[340px] bg-[#363435]/60 p-2 rounded">
-                    <form @submit.prevent="Buscar_En_Boletin" class="flex items-center bg-white rounded px-3 py-1.5 shadow-inner">
-                        <button type="submit" class="text-gray-500 hover:text-[#172c3f] mr-2 cursor-pointer" title="Buscar">
-                            🔍
-                        </button>
+                <!-- Buscador (Derecha) -->
+                <form
+                    @submit.prevent="Buscar_En_Boletin"
+                    class="w-full md:w-[390px] bg-[#142c3e]/85 backdrop-blur-md p-1.5 rounded-lg border border-white/20 shadow-lg flex flex-row items-center gap-1.5"
+                >
+                    <div class="relative flex-1 flex items-center">
+                        <!-- Ícono lupa izquierda -->
+                        <svg
+                            class="w-4 h-4 text-gray-400 absolute left-3 pointer-events-none"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            viewBox="0 0 24 24"
+                        >
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+                        </svg>
+
                         <input
                             v-model="Texto_Busqueda"
                             type="text"
-                            placeholder="OPTIMIZADO POR Google"
-                            class="w-full text-sm text-gray-700 placeholder-gray-400 focus:outline-none bg-transparent"
+                            placeholder="Buscar edictos, leyes, decretos..."
+                            class="w-full bg-white text-[#142c3e] placeholder-gray-400 text-xs sm:text-sm font-medium text-left border-0 pl-9 pr-7 py-2 rounded-md focus:outline-none focus:ring-2 focus:ring-[#19b7ff]"
                         />
+
+                        <!-- Botón limpiar texto -->
                         <button
                             v-if="Texto_Busqueda"
                             type="button"
-                            @click="Texto_Busqueda = ''"
-                            class="text-xs text-gray-400 hover:text-gray-700 ml-1 cursor-pointer"
+                            @click="Limpiar_Busqueda"
+                            aria-label="Limpiar búsqueda"
+                            class="absolute right-2 text-gray-400 hover:text-gray-700 text-sm font-bold cursor-pointer"
                         >
                             ✕
                         </button>
-                    </form>
-                </div>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="bg-[#1b86d9] hover:bg-[#19b7ff] text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-md transition-colors cursor-pointer shrink-0"
+                    >
+                        Buscar
+                    </button>
+                </form>
 
             </div>
 
@@ -168,14 +189,14 @@
 </template>
 
 <script setup>
-
-    // ----- Imports ----- //
     import { ref } from 'vue'
     import { useRouter, useRoute } from 'vue-router'
 
-    // ----- Variables Complejas ----- //
     const router = useRouter()
     const route = useRoute()
+
+    const Texto_Busqueda = ref('')
+    const Mostrar_Menu = ref(false)
 
     const Menu_Items = [
         { nombre: 'Inicio', ruta: '/', externo: false },
@@ -186,15 +207,16 @@
         { nombre: 'RED DE BOLETINES', ruta: 'https://reddeboletines.gob.ar/', externo: true }
     ]
 
-    // ----- Variables Reactivas ----- //
-    const Mostrar_Menu = ref(false)
-    const Texto_Busqueda = ref('')
-
-    // ----- Funciones ----- //
     const Buscar_En_Boletin = () => {
-        if (!Texto_Busqueda.value.trim()) return
-        const consulta = encodeURIComponent(`site:boletinoficial.cba.gov.ar ${Texto_Busqueda.value.trim()}`)
-        window.open(`https://www.google.com/search?q=${consulta}`, '_blank', 'noopener,noreferrer')
+        const consulta = Texto_Busqueda.value.trim()
+        if (!consulta) return
+        router.push({ path: '/', query: { q: consulta } })
     }
 
+    const Limpiar_Busqueda = () => {
+        Texto_Busqueda.value = ''
+        if (route.query.q) {
+            router.push({ path: '/' })
+        }
+    }
 </script>

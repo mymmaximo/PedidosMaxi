@@ -1,6 +1,157 @@
 @import "tailwindcss";
 /* -------------------------------------------PRINCIPAL------------------------------------------- */
+@layer base {
+    body {
+        @apply m-0 p-0 overflow-x-hidden;
+    }
 
+    form {
+        @apply flex flex-col gap-2 lg:gap-3 2xl:gap-3;
+    }
+
+    h1 {
+        @apply
+        text-black
+        text-xl
+        sm:text-xl
+        md:text-2xl
+        lg:text-2xl
+        xl:text-2xl
+        2xl:text-3xl
+        font-bold  
+        font-['Oswald']
+        p-1
+        lg:p-2
+        2xl:p-3
+        select-none;
+    }
+
+    h2 {
+        @apply
+        text-black
+        font-['Josefin_Sans']
+        text-xl
+        sm:text-base
+        md:text-base
+        lg:text-base
+        xl:text-base
+        2xl:text-base
+        select-none;
+    }
+
+    h3 {
+        @apply
+        text-black
+        font-['Josefin_Sans']
+        text-lg
+        sm:text-base
+        md:text-base
+        lg:text-base
+        xl:text-base
+        2xl:text-base
+        select-none;
+    }
+
+    h4 {
+        @apply
+        text-3xl
+        sm:text-2xl
+        md:text-2xl
+        lg:text-2xl
+        xl:text-2xl
+        2xl:text-3xl
+        font-bold  
+        font-['Oswald']
+        p-1
+        lg:p-2
+        2xl:p-3
+        select-none;
+    }
+
+    input {
+        @apply
+        place-self-center
+        cursor-text
+        text-gray-700 text-center font-semibold
+        bg-green-100
+        border-green-800 rounded-sm border-2
+        outline-none transition-all
+        w-full
+        p-1
+        px-2
+        lg:px-2
+        2xl:px-2
+        text-xl
+        sm:text-base
+        md:text-base
+        lg:text-base
+        xl:text-base
+        2xl:text-base;
+    }
+
+    input[type="number"] {
+        @apply
+        place-self-center
+        cursor-text
+        text-gray-700 text-center font-semibold
+        bg-green-100
+        border-green-800 rounded-sm border-1
+        outline-none transition-all
+        text-xl
+        sm:text-base
+        md:text-base
+        lg:text-base
+        xl:text-base
+        2xl:text-base
+        w-full
+        p-1
+        px-2
+        lg:px-2
+        2xl:px-2
+        focus:border-green-800 
+        focus:ring-4 
+        focus:ring-green-500/30
+        focus:-translate-y-0.5 focus:shadow-md;
+    }
+
+    input[type="radio"] {
+        @apply 
+        w-3
+        lg:w-5
+        2xl:w-7
+        accent-green-600 
+        cursor-pointer;
+    }
+
+    label {
+        @apply select-none;
+    }
+
+    select {
+        @apply
+        place-self-center
+        cursor-pointer
+        text-black text-center font-semibold
+        bg-white/75
+        border-green-800 rounded-sm border-1
+        outline-none transition-all
+        text-base
+        lg:text-base
+        2xl:text-base
+        w-full
+        p-1
+        px-2
+        lg:px-2
+        2xl:px-2
+        focus:border-green-800 
+        focus:ring-4 
+        focus:ring-green-500/30;
+    }
+
+    img {
+        @apply mx-auto object-contain;
+    }
+}
 /* App */
 #app {
     @apply
