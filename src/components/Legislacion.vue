@@ -60,7 +60,7 @@
                         :key="norma.titulo"
                     >
                         <div class="bg-[#142c3e] text-[#fafafa] px-5 py-3.5 text-xl sm:text-[26px] font-semibold leading-[1.2] mb-3.5">
-                            {{ norma.titulo }} a
+                            {{ norma.titulo }} 
                         </div>
                         <div class="text-right">
                             <a
